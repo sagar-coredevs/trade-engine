@@ -1,0 +1,25 @@
+{
+  "name": "trade-engine",
+  "version": "1.0.0",
+  "description": "Trading engine with Binance and Bybit",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "binance": "ts-node src/binance.ts",
+    "bybit": "ts-node src/bybit.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^25.3.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "binance": "^3.4.3",
+    "bybit-api": "^4.6.0"
+  }
+}
